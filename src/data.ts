@@ -32,14 +32,46 @@ export const TABS: { id: TabId; label: string }[] = [
 ];
 
 export const SETAS = [
-  'MQA',
-  'CETA',
-  'TETA',
-  'SSETA',
-  'ETDP SETA',
-  'MERSETA',
-  'LGSETA',
-  'AgriSETA',
+  {
+    short: 'MQA',
+    name: 'Mining Qualifications Authority',
+    hue: 'from-amber-400 to-amber-600',
+  },
+  {
+    short: 'CETA',
+    name: 'Construction Education & Training Authority',
+    hue: 'from-sky-400 to-sky-600',
+  },
+  {
+    short: 'TETA',
+    name: 'Transport Education & Training Authority',
+    hue: 'from-emerald-400 to-emerald-600',
+  },
+  {
+    short: 'SSETA',
+    name: 'Safety & Security Sector Education & Training Authority',
+    hue: 'from-rose-400 to-rose-600',
+  },
+  {
+    short: 'ETDP SETA',
+    name: 'Education, Training & Development Practices',
+    hue: 'from-brand-400 to-brand-600',
+  },
+  {
+    short: 'MERSETA',
+    name: 'Manufacturing, Engineering & Related Services',
+    hue: 'from-teal-400 to-teal-600',
+  },
+  {
+    short: 'LGSETA',
+    name: 'Local Government Sector Education & Training Authority',
+    hue: 'from-indigo-400 to-indigo-600',
+  },
+  {
+    short: 'AgriSETA',
+    name: 'Agriculture Sector Education & Training Authority',
+    hue: 'from-lime-400 to-lime-600',
+  },
 ];
 
 export const STATS = [
@@ -156,10 +188,12 @@ export const MILESTONES = [
 ];
 
 export const TEAM = [
-  { name: 'Nomsa Mahlangu', role: 'Founder & Managing Director', initials: 'NM', focus: 'Skills development strategy' },
-  { name: 'Johan Pretorius', role: 'Training Operations Manager', initials: 'JP', focus: 'Mining & safety programs' },
-  { name: 'Thandi Nkosi', role: 'Head: Assessor & Moderator Development', initials: 'TN', focus: 'ETDP qualifications' },
-  { name: 'Sipho Dlamini', role: 'Client & Learnership Coordinator', initials: 'SD', focus: 'Employer partnerships' },
+  { name: 'Evelyn Ramoroa', role: 'Founder and Director', initials: 'ER', focus: 'Leadership & strategy' },
+  { name: 'Theriso Letule', role: 'Admin & Quality Assurance', initials: 'TL', focus: 'Quality management' },
+  { name: 'Boitumelo Moganatse', role: 'Facilitator & Assessor', initials: 'BM', focus: 'ETDP SETA' },
+  { name: 'Emmaula Maphalla', role: 'Facilitator & Assessor', initials: 'EM', focus: 'EWSETA' },
+  { name: 'Comfort Mqwati', role: 'Admin', initials: 'CM', focus: 'Learner support' },
+  { name: 'Katlego Ramoroa', role: 'Software Developer', initials: 'KR', focus: 'Systems & digital' },
 ];
 
 export const GALLERY = [

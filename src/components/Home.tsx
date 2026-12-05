@@ -86,9 +86,16 @@ export default function Home({ onNavigate }: Props) {
               {[...SETAS, ...SETAS].map((seta, i) => (
                 <span
                   key={i}
-                  className="whitespace-nowrap rounded-full border border-slate-200 bg-slate-50 px-4 py-1.5 font-display text-sm font-600 text-slate-500"
+                  className="flex items-center gap-2 whitespace-nowrap rounded-full border border-slate-200 bg-slate-50 py-1.5 pl-2 pr-4"
                 >
-                  {seta}
+                  <span
+                    className={`grid h-7 w-7 place-items-center rounded-full bg-gradient-to-br ${seta.hue} font-display text-[10px] font-700 text-white`}
+                  >
+                    {seta.short.charAt(0)}
+                  </span>
+                  <span className="font-display text-sm font-600 text-slate-500">
+                    {seta.short}
+                  </span>
                 </span>
               ))}
             </div>
@@ -96,7 +103,47 @@ export default function Home({ onNavigate }: Props) {
         </div>
       </section>
 
-      {/* Two pathways */}
+      {/* SETA accreditation logos */}
+      <section className="bg-slate-50 py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-2xl text-center">
+            <span className="text-sm font-semibold uppercase tracking-widest text-brand-600">
+              Our accreditations
+            </span>
+            <h2 className="mt-3 font-display text-3xl font-700 tracking-tight text-slate-900 sm:text-4xl">
+              Accredited with all the SETAs
+            </h2>
+            <p className="mt-4 text-slate-600">
+              Every certificate we issue is recognized by employers and industry bodies across
+              South Africa.
+            </p>
+          </div>
+
+          <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+            {SETAS.map((seta) => (
+              <div
+                key={seta.short}
+                className="group flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-md"
+              >
+                <span
+                  className={`grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-gradient-to-br ${seta.hue} font-display text-sm font-700 text-white shadow-sm`}
+                >
+                  {seta.short
+                    .replace(' SETA', '')
+                    .slice(0, 2)
+                    .toUpperCase()}
+                </span>
+                <div>
+                  <div className="font-display text-sm font-700 text-slate-900">
+                    {seta.short}
+                  </div>
+                  <div className="text-[11px] leading-snug text-slate-500">{seta.name}</div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
       <section className="bg-slate-50 py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">

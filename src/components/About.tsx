@@ -159,17 +159,17 @@ export default function About({ onNavigate }: Props) {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <span className="text-sm font-semibold uppercase tracking-widest text-brand-600">
-              The people
+              Meet the team
             </span>
             <h2 className="mt-3 font-display text-3xl font-700 tracking-tight text-slate-900 sm:text-4xl">
-              Facilitators who know the industry
+              The people behind Faranang
             </h2>
             <p className="mt-4 text-slate-600">
-              Our facilitators and assessors are registered with the relevant SETAs and bring
-              years of real workplace experience to every cohort.
+              Our office team and SETA-registered facilitators bring years of real workplace
+              experience to every cohort.
             </p>
           </div>
-          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {TEAM.map((member) => (
               <div
                 key={member.name}

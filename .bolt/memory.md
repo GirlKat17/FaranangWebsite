@@ -14,19 +14,22 @@
 
 ## Visual design & UX direction
 
-- Pages restructured: Home (hero with SETA Accredited badge, SETA scrolling strip, "Two ways to grow" audience split, program cards with NQF levels), About (story, mission, SA milestone timeline, facilitator team), Gallery (filterable: Training / Mining / Events — mine-site safety inductions, assessor cohorts, learnership graduations), Contact.
+- Pages: Home (hero with SETA Accredited badge, SETA scrolling strip, "Two ways to grow" audience split, program cards with NQF levels), About (story, mission, SA milestone timeline, team), Gallery (filterable: Training / Mining / Events), Contact.
+- SETA branding on Home: marquee upgraded to badge-style cards with colored monograms, plus a dedicated "Accredited with all the SETAs" grid (MQA, CETA, TETA, SSETA, ETDP SETA, MERSETA, LGSETA, AgriSETA) with full names — these are styled monogram badges, not official SETA logo images (real logos pending image files).
+- Team section on About replaced with real office team, 3-column grid of 6 cards: Evelyn Ramoroa (Founder & Director), Theriso Letule (Admin & QA), Boitumelo Moganatse (Facilitator & Assessor, ETDP SETA), Emmaula Maphalla (Facilitator & Assessor, EWSETA), Comfort Mqwati (Admin), Katlego Ramoroa (Software Developer).
 - Contact form uses an "I am enquiring as" selector (organization/mine vs. individual) with branching questions per audience.
-- Site data centralized in a data file (program/enquiry options, site content); App passes a navigation handler to pages.
+- Site data centralized in a data file; App passes a navigation handler to pages.
 - Stack: Vite + React, JSX, Tailwind, lucide-react icons, `@/` path alias (per `.bolt/prompt` instructions).
 
 ## Decisions, constraints & rationale
 
 - Full rebrand completed across Header, Footer, Home, About, Gallery, Contact, and `index.html` title; do not redo this work.
-- Gallery recategorized to match the new mining/training focus.
+- Gallery recategorized to match the mining/training focus.
 - Placeholder contact details intentionally used pending real data.
+- Team grid sized 3-across to fit six cards.
 
 ## Open questions & assumptions
 
 - Need real contact details: phone, email, street address (currently Randburg, Gauteng placeholders).
-- Need actual SETA accreditation numbers — planned to display in the footer for credibility.
-- Timeline milestones and facilitator team profiles on About page may need factual verification/replacement with real data.
+- Need actual SETA accreditation numbers — planned for the footer; also need official SETA logo image files to replace the styled monogram badges.
+- Timeline milestones on About may need factual verification.
