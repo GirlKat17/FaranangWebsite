@@ -144,6 +144,51 @@ export default function Home({ onNavigate }: Props) {
           </div>
         </div>
       </section>
+
+      {/* Training visual */}
+      <section className="bg-white py-16 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid overflow-hidden rounded-3xl bg-slate-950 shadow-2xl lg:grid-cols-2">
+            <div className="relative flex flex-col justify-center overflow-hidden px-7 py-12 sm:px-12 sm:py-16">
+              <div className="absolute -left-24 -top-24 h-64 w-64 rounded-full bg-brand-600/30 blur-3xl" />
+              <div className="absolute -bottom-24 -right-16 h-64 w-64 rounded-full bg-accent-500/20 blur-3xl" />
+              <div className="relative">
+                <span className="inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-brand-200">
+                  Learn. Grow. Take the opportunity.
+                </span>
+                <h2 className="mt-5 font-display text-3xl font-700 tracking-tight text-white sm:text-4xl">
+                  Training that connects knowledge to real skills
+                </h2>
+                <p className="mt-4 max-w-lg text-sm leading-relaxed text-slate-300 sm:text-base">
+                  Faranang brings learning, experience, coaching, and development together —
+                  so your people leave ready to use what they have learned in the workplace.
+                </p>
+                <div className="mt-7 flex flex-wrap gap-2">
+                  {['Knowledge', 'Experience', 'Skills', 'Development'].map((item) => (
+                    <span key={item} className="rounded-full bg-white/10 px-3 py-1.5 text-xs font-medium text-white">
+                      {item}
+                    </span>
+                  ))}
+                </div>
+                <button
+                  onClick={() => onNavigate('contact')}
+                  className="group mt-8 inline-flex items-center gap-2 rounded-full bg-accent-500 px-5 py-2.5 text-sm font-semibold text-slate-950 transition-all hover:bg-accent-400 active:scale-95"
+                >
+                  Find the right program
+                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                </button>
+              </div>
+            </div>
+            <div
+              className="min-h-[22rem] bg-cover bg-center lg:min-h-full"
+              style={{ backgroundImage: "url('/training-development_2.jpg')" }}
+              aria-label="Training and development illustration"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Two pathways */}
       <section className="bg-slate-50 py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
@@ -314,15 +359,9 @@ export default function Home({ onNavigate }: Props) {
               </ul>
             </div>
 
-            <div
-              className="relative overflow-hidden rounded-3xl bg-cover bg-center p-4 shadow-xl"
-              style={{
-                backgroundImage:
-                  "linear-gradient(135deg, rgba(15, 23, 42, 0.08), rgba(26, 112, 245, 0.18)), url('/training-development_2.jpg')",
-              }}
-            >
-              <div className="absolute inset-0 bg-white/10" />
-              <div className="relative grid gap-4 rounded-3xl border border-white/70 bg-white/90 p-6 backdrop-blur-sm">
+            <div className="relative">
+              <div className="absolute -inset-4 rounded-3xl bg-gradient-to-br from-brand-100 to-accent-100 blur-2xl opacity-60" />
+              <div className="relative grid gap-4 rounded-3xl border border-slate-200 bg-white p-6 shadow-xl">
                 <div className="mb-1 inline-flex w-fit items-center rounded-full bg-brand-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-brand-700">
                   Learning that lasts
                 </div>
